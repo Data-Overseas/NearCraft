@@ -1,3 +1,15 @@
+> **Arquivado em 02/12/2026.** O NearCraft faz parte do [Vanguard](https://github.com/Data-Overseas/Vanguard) (módulo *Embarcações*), que usa modelos mais novos. Aqui ficam o treino do primeiro modelo (nc1) e as notas de pesquisa de maio e junho de 2026.
+>
+> Os arquivos pesados estão na [release](../../releases):
+>
+> | Arquivo na release | Caminho original |
+> |---|---|
+> | `nearcraft_nc1.pt` | raiz |
+> | `nearcraft_nc1-run1-best.pt` | `.archived/nearcraft_nc1.pt` e `models/results/results_nearcraft_run1/runs/nearcraft_yolov8m/weights/best.pt` (idênticos) |
+> | `yolov8m.pt`, `yolo26n.pt` | `models/results/results_nearcraft_run1/` |
+> | `output_nc1_MVI_1451_Haze.mp4`, `output_nc1_MVI_1469.mp4` | `.archived/` |
+> | `jmse-11-00578.epub` | raiz |
+
 # **NearCraft**
 > Real-time computer-vision detection and tracking of small vessels approaching ships in the Port of Santos
 > - `Author` Gabriel L. S. Silva

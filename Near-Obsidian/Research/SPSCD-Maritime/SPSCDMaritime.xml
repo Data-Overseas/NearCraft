@@ -1,0 +1,1315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.3 20210610//EN" "JATS-journalpublishing1-3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.3" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">jmse</journal-id>
+      <journal-title-group>
+        <journal-title>Journal of Marine Science and Engineering</journal-title>
+        <abbrev-journal-title abbrev-type="publisher">J. Mar. Sci. Eng.</abbrev-journal-title>
+        <abbrev-journal-title abbrev-type="pubmed">Journal of Marine Science and Engineering</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2077-1312</issn>
+      <publisher>
+        <publisher-name>MDPI</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3390/jmse11030578</article-id>
+      <article-id pub-id-type="publisher-id">jmse-11-00578</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Image Dataset for Neural Network Performance Estimation with Application to Maritime Ports</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-9365-959X</contrib-id>
+          <name>
+            <surname>Petkovi&#x107;</surname>
+            <given-names>Miro</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing &#x2013; original draft</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+          <xref rid="af1-jmse-11-00578" ref-type="aff">1</xref>
+          <xref rid="c1-jmse-11-00578" ref-type="corresp">*</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-6649-1461</contrib-id>
+          <name>
+            <surname>Vujovi&#x107;</surname>
+            <given-names>Igor</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+          <xref rid="af1-jmse-11-00578" ref-type="aff">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-4118-4761</contrib-id>
+          <name>
+            <surname>Lu&#x161;i&#x107;</surname>
+            <given-names>Zvonimir</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Resources" vocab-term-identifier="https://credit.niso.org/contributor-roles/resources/">Resources</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <xref rid="af2-jmse-11-00578" ref-type="aff">2</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-5825-8026</contrib-id>
+          <name>
+            <surname>&#x160;oda</surname>
+            <given-names>Jo&#x161;ko</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+          <xref rid="af1-jmse-11-00578" ref-type="aff">1</xref>
+        </contrib>
+      </contrib-group>
+      <aff id="af1-jmse-11-00578"><label>1</label>Signal Processing, Analysis, and Advanced Diagnostics Research and Education Laboratory (SPAADREL), Faculty of Maritime Studies, University of Split, 21000 Split, Croatia; <email>ivujovic@pfst.hr</email> (I.V.); </aff>
+      <aff id="af2-jmse-11-00578"><label>2</label>Department of Nautical Engineering, Faculty of Maritime Studies, University of Split, 21000 Split, Croatia</aff>
+      <author-notes>
+        <corresp id="c1-jmse-11-00578"><label>*</label>Correspondence: <email>mpetkovic@pfst.hr</email></corresp>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>08</day>
+        <month>03</month>
+        <year>2023</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>03</month>
+        <year>2023</year>
+      </pub-date>
+      <volume>11</volume>
+      <issue>3</issue>
+      <elocation-id>578</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>13</day>
+          <month>02</month>
+          <year>2023</year>
+        </date>
+        <date date-type="rev-recd">
+          <day>01</day>
+          <month>03</month>
+          <year>2023</year>
+        </date>
+        <date date-type="accepted">
+          <day>07</day>
+          <month>03</month>
+          <year>2023</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>&#xA9; 2023 by the authors.</copyright-statement>
+        <copyright-year>2023</copyright-year>
+        <license license-type="open-access">
+          <license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p>
+        </license>
+      </permissions>
+      <abstract>
+        <p>Automated surveillance systems based on machine learning and computer vision constantly evolve to improve shipping and assist port authorities. The data obtained can be used for port and port property surveillance, traffic density analysis, maritime safety, pollution assessment, etc. However, due to the lack of datasets for video surveillance and ship classification in real maritime zones, there is a need for a reference dataset to compare the obtained results. This paper presents a new dataset for estimating detection and classification performance which provides versatile ship annotations and classifications for passenger ports with a large number of small- to medium-sized ships that were not monitored by the automatic identification system (AIS) and/or the vessel traffic system (VTS). The dataset is considered general for the Mediterranean region since many ports have a similar maritime traffic configuration as the Port of Split, Croatia. The dataset consists of 19,337 high-resolution images with 27,849 manually labeled ship instances classified into 12 categories. The vast majority of the images contain the port and starboard sides of the ships. In addition, the images were acquired in a real maritime zone at different times of the year, day, weather conditions, and sea state conditions.</p>
+      </abstract>
+      <kwd-group>
+        <kwd>visual image dataset</kwd>
+        <kwd>ship classification</kwd>
+        <kwd>computer vision</kwd>
+        <kwd>machine learning</kwd>
+        <kwd>maritime zone</kwd>
+      </kwd-group>
+      <funding-group>
+        <award-group>
+          <funding-source>&#x201C;Functional integration of the University of Split, PMF/PFST/KTF through the development of scientific and research infrastructure in the three faculty (3F) building&#x201D;</funding-source>
+          <award-id>KK.01.1.1.02.0018</award-id>
+        </award-group>
+        <funding-statement>This research received no external funding, but the equipment used is obtained by the project &#x201C;Functional integration of the University of Split, PMF/PFST/KTF through the development of scientific and research infrastructure in the three faculty (3F) building&#x201D; grant number: KK.01.1.1.02.0018.</funding-statement>
+      </funding-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="sec1-jmse-11-00578" sec-type="intro">
+      <title>1. Introduction</title>
+      <p>Many Mediterranean ports have a versatile port structure. In addition to passenger terminals for local or international ferry lines, they may also have a nautical marina, berths for large cruise ships, berths for local ships or fishing boats, etc. This leads to a diverse configuration of maritime traffic, ranging from smaller boats of all types, for example, sailboats or speedboats, to passenger ferries and large cruise ships. Maritime traffic is typically monitored by an AIS and/or VTS systems. The data obtained from these systems can be used for various scientific research, such as maritime traffic density analysis [<xref ref-type="bibr" rid="B1-jmse-11-00578">1</xref>] or developing collision prediction models to improve maritime safety [<xref ref-type="bibr" rid="B2-jmse-11-00578">2</xref>]. Datasets with this type of data already exist [<xref ref-type="bibr" rid="B3-jmse-11-00578">3</xref>], but not every ship is required to have AIS transponders on board or to report to the relevant VTS service when entering or leaving the VTS zone [<xref ref-type="bibr" rid="B4-jmse-11-00578">4</xref>]. This means that conventional traffic monitoring systems do not monitor many types of small and medium sized non-commercial ships. The motivation of this paper is to overcome the above-mentioned limitations of maritime traffic monitoring systems by using video surveillance, machine learning, and computer vision. In particular, by implementing deep convolutional neural networks (DCNNs) in video surveillance, we can obtain detailed information about the maritime traffic in a particular maritime zone.</p>
+      <sec id="sec1dot1-jmse-11-00578">
+        <title>1.1. Related Work</title>
+        <p>There are many different datasets for use in computer vision, which are discussed in this section. However, the lack of datasets for video surveillance and ship classification in real Mediterranean maritime zones poses a problem for the training, validation, and performance estimation of a DCNN model. The application of DCNN models in video surveillance can range from ship counting, maritime security, object detection and tracking, horizon detection, environmental damage monitoring, tourism, etc.</p>
+        <p>Bloisi et al. [<xref ref-type="bibr" rid="B5-jmse-11-00578">5</xref>] introduced the MarDCT dataset with the goal of &#x201C;provide visual data that can be used to help in developing intelligent surveillance system for the maritime environment. The datasets are divided according to the type of Ground Truth in: Detection, Classification and Tracking.&#x201D; but some videos contain the Ground Truth (GT), while others do not, and there is also no Bounding Box (BB) GT in the dataset. An interesting and useful dataset is presented by Mahadevan and Vasconcelos [<xref ref-type="bibr" rid="B6-jmse-11-00578">6</xref>]. However, it should be noted that this dataset covers only a limited number of small boats. Another feature of the dataset is that it has been prepared for use in Matlab (3D array variable).</p>
+        <p>A dynamic scene, such as maritime zone surveillance, with visible changes in illumination, is very challenging [<xref ref-type="bibr" rid="B7-jmse-11-00578">7</xref>,<xref ref-type="bibr" rid="B8-jmse-11-00578">8</xref>]. In [<xref ref-type="bibr" rid="B9-jmse-11-00578">9</xref>,<xref ref-type="bibr" rid="B10-jmse-11-00578">10</xref>], efforts are made to provide a reasonable, realistic problem dataset. However, Hashmani and Umair [<xref ref-type="bibr" rid="B9-jmse-11-00578">9</xref>] focused on horizon line detection, while in the work of Wang et al. [<xref ref-type="bibr" rid="B10-jmse-11-00578">10</xref>], only a few video sequences could be used for maritime applications. The dataset in [<xref ref-type="bibr" rid="B11-jmse-11-00578">11</xref>] consists of five classes of ships: cargo, military, carrier, cruise, and tankers. Lin et al. presented the dataset COCO [<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>] which contains many images, including ships, but is not specific to ships or maritime applications.</p>
+        <p>Furthermore, the Singapore Maritime Dataset (SMD) was created by Prasad et al. [<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>] using Canon 70D cameras in Singapore waters. The dataset is divided into two parts: on-shore videos and on-board videos. Additionally, the videos were recorded using a camera on land on a fixed platform and a camera on board a moving ship, respectively. Moreover, the videos were taken at different locations and routes and therefore did not capture the same scene. The third part is near infrared (NIR) videos.</p>
+        <p>A large dataset of ships, called SeaShips, was introduced by Shao et al. [<xref ref-type="bibr" rid="B14-jmse-11-00578">14</xref>] with the goal of advancing research and applications of ship object detection algorithms. The images are extracted from video segments captured by a video surveillance system and include six common types of ships (ore carrier, bulk cargo carrier, general cargo ship, container ship, fishing boat, and passenger ship).</p>
+        <p>In the study of Patino, Cane, and Ferryman [<xref ref-type="bibr" rid="B15-jmse-11-00578">15</xref>], a multimodal maritime dataset is presented that consists of a set of scenarios simulating attacks on a ship by small, fast-moving boats. It can be used to train and test threat detection and classification systems and was recorded using AIS, GPS, radar, and visible and thermal cameras. Kaur et al. [<xref ref-type="bibr" rid="B16-jmse-11-00578">16</xref>] introduced a large Sea Situational Awareness (SeaSAw) dataset, intended to enhance ship perception technology. The dataset is acquired using various cameras on moving ships with general ship classifications.</p>
+        <p>The Maritime Synthetic (MarSyn) dataset was presented by Ribeiro, Damas, and Bernardino [<xref ref-type="bibr" rid="B17-jmse-11-00578">17</xref>] and consists of 25 photorealistic video sequences, each containing 1000 images. The goal is to simulate different maritime scenarios and conditions, such as sunny, cloudy, and sunset environments, near-shore imagery, and reflections on the water. The vessels vary in type (cargo ships, military ships, fishing boats, speedboats, rescue rafts, and others), length (from 3 m to 125 m), shape, and color. The simulated camera is attached to a UAV and moved accordingly to capture images from a height between 150 and 1000 m. The video sequences and images in this dataset are photo-realistically simulated and not taken in a real maritime zone.</p>
+        <p>Atalar and Bartan [<xref ref-type="bibr" rid="B18-jmse-11-00578">18</xref>] developed three different classification algorithms for the classification of different types of ships as part of the project. The dataset used consists of 10 different ship classes: aircraft carriers, bulkers, cruise ships, fire-fighting vessels, fishing vessels, inland dry cargo vessels, restaurant ships, motor yachts, drilling rigs, and submarines. The SVM algorithm was used to train a convolutional neural network with 1000 images. Wang et al. [<xref ref-type="bibr" rid="B19-jmse-11-00578">19</xref>] collected open-source images from the Internet and compiled a dataset with 12 categories of ships.</p>
+        <p><xref ref-type="table" rid="jmse-11-00578-t001">Table 1</xref> shows the total number of images, ship categories, and ship instances within the datasets investigated in this paper. From this, we can conclude that SeaSAw has the largest number of images and ship instances, while MarDCT has the largest number of ship categories.</p>
+        <p>Zhang et al. [<xref ref-type="bibr" rid="B20-jmse-11-00578">20</xref>] investigated the application of the improved You Only Look Once (YOLO) DCNN for ship detection, and datasets considered particularly important were presented. Park et al. [<xref ref-type="bibr" rid="B21-jmse-11-00578">21</xref>] evaluated the application of different DCNN models from the YOLO family on the SMD dataset. The application of the same models on embedded edge devices for maritime object detection is investigated by Heller et al. [<xref ref-type="bibr" rid="B22-jmse-11-00578">22</xref>].</p>
+      </sec>
+      <sec id="sec1dot2-jmse-11-00578">
+        <title>1.2. Problem Statement</title>
+        <p>In this paper, it is hypothesized that Mediterranean ports have a specific configuration of maritime traffic that is highly dependent on the port structure and can range from smaller boats of all types, such as sailboats and speedboats, to passenger ferries and large cruise ships. Therefore, while researching maritime datasets with the goal of training, validating, and evaluating the performance of DCNN models such as [<xref ref-type="bibr" rid="B23-jmse-11-00578">23</xref>], it became clear that most datasets are unsuitable for use in this maritime zone. This is because some datasets are not created for this purpose [<xref ref-type="bibr" rid="B9-jmse-11-00578">9</xref>,<xref ref-type="bibr" rid="B10-jmse-11-00578">10</xref>], some have not been updated over the years or contain low-resolution images and videos and lack ground truth [<xref ref-type="bibr" rid="B5-jmse-11-00578">5</xref>], the ship images were taken from above (satellite or unmanned aerial vehicle) [<xref ref-type="bibr" rid="B5-jmse-11-00578">5</xref>,<xref ref-type="bibr" rid="B17-jmse-11-00578">17</xref>], they lack a suitable ship classification [<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>,<xref ref-type="bibr" rid="B16-jmse-11-00578">16</xref>], or the annotated ships do not fit the Mediterranean maritime traffic profile [<xref ref-type="bibr" rid="B6-jmse-11-00578">6</xref>,<xref ref-type="bibr" rid="B11-jmse-11-00578">11</xref>,<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>,<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>,<xref ref-type="bibr" rid="B14-jmse-11-00578">14</xref>,<xref ref-type="bibr" rid="B15-jmse-11-00578">15</xref>,<xref ref-type="bibr" rid="B17-jmse-11-00578">17</xref>,<xref ref-type="bibr" rid="B18-jmse-11-00578">18</xref>,<xref ref-type="bibr" rid="B19-jmse-11-00578">19</xref>].</p>
+        <p>Therefore, this paper aims to fill this gap, i.e., a new dataset is presented to complement other available datasets for ship detection, classification, or algorithm performance estimation for passenger ports. The methodology presented in this paper is based on the work in [<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>,<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>,<xref ref-type="bibr" rid="B14-jmse-11-00578">14</xref>] and adapted for our application. <xref ref-type="fig" rid="jmse-11-00578-f001">Figure 1</xref> shows the flowchart of the detailed dataset creation process used in this paper. The dataset creation process started with acquiring video sequences of real maritime traffic (explained in <xref ref-type="sec" rid="sec2dot3-jmse-11-00578">Section 2.3</xref> and <xref ref-type="sec" rid="sec2dot4-jmse-11-00578">Section 2.4</xref>), followed by manual image extraction and selection (explained in <xref ref-type="sec" rid="sec2dot4-jmse-11-00578">Section 2.4</xref>). Afterward, the ships are annotated on the images and classified using a ship classification procedure described in <xref ref-type="sec" rid="sec2dot5-jmse-11-00578">Section 2.5</xref> and <xref ref-type="sec" rid="sec2dot6-jmse-11-00578">Section 2.6</xref>. To the best of our best knowledge, no publicly available dataset covers this geographic location and maritime traffic profile.</p>
+        <p>The main scientific contribution, i.e., the differences between other datasets and the proposed dataset, are the following:</p>
+        <list list-type="bullet">
+          <list-item>
+            <p>The proposed dataset focuses on real maritime traffic in a particular Mediterranean port with significant passenger ship traffic, nautical marina ship traffic, and recreational ship traffic, with a large number of ships not monitored by conventional monitoring systems (AIS or VTS);</p>
+          </list-item>
+          <list-item>
+            <p>Higher background diversity in the images is achieved by recording the images at different times of the year and day and under different weather and sea state conditions;</p>
+          </list-item>
+          <list-item>
+            <p>The ship images mostly contain the port and starboard sides of the ships.</p>
+          </list-item>
+        </list>
+        <p>This paper is organized as follows: The second Section shows the geographical location and characteristics of the Port of Split, as well as camera positioning and specification, and then explains image extraction and selection, ship classification, and the image annotation process. The third Section discusses the statistical properties of the dataset, and finally, the fourth Section presents concluding remarks and future work.</p>
+      </sec>
+    </sec>
+    <sec id="sec2-jmse-11-00578" sec-type="methods">
+      <title>2. Methodology</title>
+      <sec id="sec2dot1-jmse-11-00578">
+        <title>2.1. Geographical Location</title>
+        <p>The city of Split is the economic and cultural center of the Croatian region of Dalmatia and the second largest city in the country. Due to its geographic location, proximity to the airport, and recent tourism growth, Split has also become an important transportation hub between the mainland and the islands. As shown in <xref ref-type="fig" rid="jmse-11-00578-f002">Figure 2</xref>, according to the Split Port Authority [<xref ref-type="bibr" rid="B24-jmse-11-00578">24</xref>], in 2009, 3,955,846 passengers and 657,871 vehicles were transported, while in 2019, 5,607,789 passengers and 829,594 vehicles were transported (disruption caused by the COVID-19 pandemic is ignored). In the above-mentioned ten-year period, the number of passengers increased by 42%, while the number of transported vehicles increased by 26%. This makes it the largest passenger port in Croatia and the third largest passenger port in the Mediterranean regarding the number of passengers and vehicles transported. These facts underline the importance of detailed maritime traffic monitoring for this port.</p>
+      </sec>
+      <sec id="sec2dot2-jmse-11-00578">
+        <title>2.2. Characteristics of Port of Split</title>
+        <p>Due to the nature of the port of Split, maritime traffic consists mainly of passenger ships of various sizes. Additionally, it has to be pointed out that there are no cargo ship arrivals. The generalized configuration of the port is shown in <xref ref-type="fig" rid="jmse-11-00578-f003">Figure 3</xref>. The inner berths 1 are reserved for high-speed crafts operating on various routes between the mainland and the islands. The same berths are also used for small passenger ships (e.g., excursion boats) for tourist trips. Inner berths 2 and 3 are reserved for domestic and international coastal ferries, while outer berths are for large passenger ships (e.g., cruise ships) or larger ferries. Locals mainly use the city port basin with small private and fishing boats, and in the summer season, also by speedboats of all sizes for tourist transfers. In the western part of the port, there is a nautical marina, which houses sailing clubs with a number of small sailboats for training, as well as moorings for private and chartered sailboats and yachts. Next to the marina, toward the city port basin, there is an area reserved for larger yachts, sailboats, catamarans, and excursion boats.</p>
+        <p>This port configuration ensures the diversity of maritime traffic since the port can accommodate different types of ships, as mentioned above. Most of these ships are not monitored by conventional maritime traffic monitoring systems. In order to monitor all maritime traffic entering and leaving the Port of Split, a long-range (LR) surveillance camera was procured as part of the project and mounted on the building overlooking the entrance to the port in January 2020. The location of the camera is shown as a red circle in <xref ref-type="fig" rid="jmse-11-00578-f003">Figure 3</xref>, while black lines depict the camera&#x2019;s field of view. The camera coordinates are as follows: Latitude 43&#xB0;30&#x2032;04&#x2033; N, Longitude 16&#xB0;25&#x2032;48&#x2033; E, mounted 9 m above sea level.</p>
+      </sec>
+      <sec id="sec2dot3-jmse-11-00578">
+        <title>2.3. Camera Specification</title>
+        <p>Similar studies on maritime datasets have successfully used a single [<xref ref-type="bibr" rid="B9-jmse-11-00578">9</xref>,<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>], or a set of visual range cameras [<xref ref-type="bibr" rid="B5-jmse-11-00578">5</xref>,<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>], and the presented dataset focuses primarily on visible-range detection methods. For LR video surveillance, the Dahua DH-TPC -PT8620A-T is used. It is a hybrid network pan and tilt camera for outdoor applications with IP67 protection. The camera is mounted and fixed to monitor ships entering and leaving the Port of Split. Since it is a network camera, the main stream is routed to a laboratory computer in H.264 compression, high-definition (HD) quality resolution, and 25 frames per second (FPS). The basic technical data [<xref ref-type="bibr" rid="B25-jmse-11-00578">25</xref>] of the visible camera and the visible lens are listed in <xref ref-type="table" rid="jmse-11-00578-t002">Table 2</xref>.</p>
+      </sec>
+      <sec id="sec2dot4-jmse-11-00578">
+        <title>2.4. Image Extraction and Selection</title>
+        <p>The Dahua LR camera recorded video sequences of maritime traffic from February 2020 to December 2022. In addition, the video sequences were recorded at different times of the year and day and under different weather and sea state conditions. Then, images with an HD resolution, i.e., 1920 &#xD7; 1080, were extracted from the video sequences and manually selected for the dataset. The images are saved in .jpg format and have a spatial point density of 96 dpi, a bit depth of 24, and a standard red green blue (sRGB) color representation. It should be noted that the focus was on images of ships leaving or entering the port of Split and that the dataset mainly shows the port and starboard sides of the ships.</p>
+      </sec>
+      <sec id="sec2dot5-jmse-11-00578">
+        <title>2.5. Ship Classification</title>
+        <p>Based on the goals and purpose of the dataset, as well as the nature of the Split port, we identified 12 specific ship categories with the help of experts from the Department of Nautical Engineering. In addition, when defining the ship categories, we had to take into account that the assignment of labels by DCNNs is based on prior knowledge. Therefore, it is preferable to classify ships that &#x201C;look alike&#x201D; in the same category when possible. The ship category identification number (ID), category names, and descriptions of each category are listed in <xref ref-type="table" rid="jmse-11-00578-t003">Table 3</xref>.</p>
+        <p>For example, <xref ref-type="table" rid="jmse-11-00578-t003">Table 3</xref> shows that ships with Cat. ID. 6, designated as Speed Craft, have the following characteristics: length is greater than 3 m, can be made of rubber, plastic, aluminum, etc.</p>
+      </sec>
+      <sec id="sec2dot6-jmse-11-00578">
+        <title>2.6. Image Annotation</title>
+        <p>The images are manually annotated on the desktop computer using Yolo_mark labeler, a Windows and Linux software for annotating Bounding Box (BB) around objects in images for YOLO training and/or validation [<xref ref-type="bibr" rid="B26-jmse-11-00578">26</xref>]. The format used for the image annotations is the YOLO-Darknet format [<xref ref-type="bibr" rid="B27-jmse-11-00578">27</xref>], but there are many available tools for converting from one format to another. The annotations are normalized in the range [0, 1] with respect to the image&#x2019;s height and width, making it easier to work with the annotations after scaling or stretching the images. As shown in <xref ref-type="fig" rid="jmse-11-00578-f004">Figure 4</xref>, the upper left corner of an image is always a starting point (0,0), the lower left corner is (0,1), the upper right corner is (1,0), and the lower right corner is (1,1).</p>
+        <p>Additionally, in <xref ref-type="fig" rid="jmse-11-00578-f004">Figure 4</xref>, an example image from the proposed dataset is shown, in which the ship categorized as &#x201C;Large Ferry&#x201D; (Cat. ID 10 from <xref ref-type="table" rid="jmse-11-00578-t003">Table 3</xref>) is annotated with the yellow BB, where X and Y are the normalized coordinates of the center of BB, and w and h are the normalized width and height of BB, respectively. After the image is annotated, a .txt file is created that contains all mentioned BB parameters. Then, a new line is created in the same .txt file for each annotated ship within an image. An example of the .txt file for the annotated ship from the image in <xref ref-type="fig" rid="jmse-11-00578-f004">Figure 4</xref> is shown in <xref ref-type="table" rid="jmse-11-00578-t004">Table 4</xref>. Within the proposed dataset, each image contains a .txt file with the same name as the image and is located in the same directory. Images without annotated ships contain an empty .txt file.</p>
+      </sec>
+    </sec>
+    <sec id="sec3-jmse-11-00578" sec-type="results">
+      <title>3. Results Dataset Description</title>
+      <p>In this paper, we present the Split Port Ship Classification Dataset (SPSCD) for detecting ships in passenger ports. The proposed dataset consists of a total of 27,849 ship instances manually annotated with BB and classified as described above. The distribution histogram in <xref ref-type="fig" rid="jmse-11-00578-f005">Figure 5</xref> shows the number of ship instances per class. In the proposed SPSCD dataset, the speed craft and sailing boat classes have a higher number of instances, while fishing trawlers have a lower number of instances. This is due to the nature of the maritime traffic profile in the Port of Split: fishing trawlers are not common in passenger ports, while speed crafts and sailing boats are very common, especially during the summer. Intra-class variability also affects the number of instances per class, as for example, speed crafts can come in different models and colors, different types of propulsion (the outboard engine may be clearly visible on board), etc., while classes such as high-speed craft or large ferry have lower intra-class variability.</p>
+      <p>One of the parameters in image datasets is the information about how many objects are on the images at the same time. The distribution of ships per image of the SPSDC dataset is shown in <xref ref-type="fig" rid="jmse-11-00578-f006">Figure 6</xref>, where 10,679 images contain one ship, while the rest contain between two and seven ships. Of the total 19,337 images, 2257 images contain no ships, or 11.7%. This is a good balance between images with ships and empty images, which is important for the performance estimation of algorithms or DCNN models.</p>
+      <p><xref ref-type="fig" rid="jmse-11-00578-f007">Figure 7</xref>a shows the distribution of positions of all annotations, where x and y are normalized coordinates of the center of BB. As described in <xref ref-type="sec" rid="sec2dot6-jmse-11-00578">Section 2.6</xref>, the annotation format sets the starting point (0,0) of the image in the upper left corner, which means that on the plot, the starting point of the images is in the lower left corner. Each scatters plot represents the annotation position, while the blue color range (from light blue to dark blue) represents the concentration of the annotation position.</p>
+      <p>The correlation plots in <xref ref-type="fig" rid="jmse-11-00578-f008">Figure 8</xref> show the relationship between the position of the ship&#x2019;s annotation, its width, and its height. Additionally, the width and height of the annotation and the x and y coordinates of the BB center are normalized as described in <xref ref-type="sec" rid="sec2dot6-jmse-11-00578">Section 2.6</xref>. Each scatters plot shows the number of ship annotations with specific parameters with respect to the x and y axes of that plot. The blue color range represents the concentration range. In this plot, the positions of the annotations are examined even more closely, from which it can be concluded that most of the ships are positioned in the upper half of the image. This is due to the fact that the depth of the port entrance is such that most of the ships navigate in the area that is further away from the camera and that the camera is placed at a certain height.</p>
+      <p>Additionally, there is a spot with a higher concentration of annotations of similar BB size (<xref ref-type="fig" rid="jmse-11-00578-f008">Figure 8</xref>, x-y plot; x-width and x-height plots). This is due to the fact that there is a berth for large passenger ships directly in front of the camera (outer berths in <xref ref-type="fig" rid="jmse-11-00578-f003">Figure 3</xref>). These ships had to be annotated because if the proposed dataset is used to train the DCNN model, we want a model that recognizes these ships. Otherwise, the DCNN model would consider them as background, and there would be problems in detection.</p>
+    </sec>
+    <sec id="sec4-jmse-11-00578" sec-type="discussion">
+      <title>4. Discussion</title>
+      <p>It is important to emphasize the following benefits of using the proposed dataset: there are twelve ship category classifications with descriptions and a large number of ships not monitored by conventional monitoring systems (AIS or VTS). Additionally, recording the images at different times of the year and day, under different weather and sea conditions, ensures higher background diversity in the images. Finally, the images mostly contain the port and starboard sides of the ships.</p>
+      <p>Similarly, there are many image and video datasets used for various maritime applications, such as horizon line detection [<xref ref-type="bibr" rid="B9-jmse-11-00578">9</xref>,<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>], piracy threat detection [<xref ref-type="bibr" rid="B15-jmse-11-00578">15</xref>], ship perception [<xref ref-type="bibr" rid="B16-jmse-11-00578">16</xref>], etc. Some datasets contain images that are simulated [<xref ref-type="bibr" rid="B17-jmse-11-00578">17</xref>] or collected from the Internet [<xref ref-type="bibr" rid="B19-jmse-11-00578">19</xref>], i.e., not taken in a real maritime zone. Additionally, <xref ref-type="table" rid="jmse-11-00578-t001">Table 1</xref> also shows that datasets [<xref ref-type="bibr" rid="B18-jmse-11-00578">18</xref>,<xref ref-type="bibr" rid="B19-jmse-11-00578">19</xref>] contain a relatively low number of images, which can be a problem when training a DCNN model. It has to be emphasized that, in this paper, the lack of maritime video surveillance and ship classification dataset for the real maritime zone is observed and addressed. Although there are already datasets suitable for this particular maritime zone [<xref ref-type="bibr" rid="B5-jmse-11-00578">5</xref>], the dataset has not been updated since 2013. It has to be pointed out that some videos lack the GT and the annotation GT, which is vital for DCNN applications. In addition, the images were taken from a bird&#x2019;s perspective.</p>
+      <p>Furthermore, this is also true for the dataset in [<xref ref-type="bibr" rid="B17-jmse-11-00578">17</xref>], which poses a problem in detecting ships from the port and starboard side due to the camera&#x2019;s position. On the contrary, it is observed that datasets in [<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>,<xref ref-type="bibr" rid="B15-jmse-11-00578">15</xref>,<xref ref-type="bibr" rid="B16-jmse-11-00578">16</xref>] lack appropriate ship classifications due to the nature of the datasets. The COCO dataset [<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>] is a general object detection dataset that can be used for maritime applications but only contains a single general ship category. Furthermore, the multimodal IPATCH dataset [<xref ref-type="bibr" rid="B15-jmse-11-00578">15</xref>] is focused on threat detection and event recognition, while the goal of the SeaSAw dataset [<xref ref-type="bibr" rid="B16-jmse-11-00578">16</xref>] is to improve ship perception technologies. For instance, it contains by far the largest set of images and annotations (<xref ref-type="table" rid="jmse-11-00578-t001">Table 1</xref>) and includes eight general ship categories and four non-ship categories (wind turbine, marker, mooring buoy, and miscellaneous). While some ship categories could be used, four of them consist of non-ships, while others are too general for detailed maritime traffic monitoring. This is also true for the dataset in [<xref ref-type="bibr" rid="B11-jmse-11-00578">11</xref>], which contains five ship categories (cargo, military, carrier, cruise, and tankers).</p>
+      <p>Moreover, the SeaShips dataset [<xref ref-type="bibr" rid="B14-jmse-11-00578">14</xref>] is created in the real maritime zone of Hengqin Island (China) and contains six different ship categories (ore carrier, bulk cargo carrier, general cargo ship, container ship, fishing boat, and passenger ship). The SMD dataset [<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>] was also created in a real maritime zone and contains eight different ship categories and two non-ship categories, but it has to be pointed out that the problem is that most of the ship instances are assigned to a single category. The vast majority of the abovementioned ship categories from [<xref ref-type="bibr" rid="B11-jmse-11-00578">11</xref>,<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>,<xref ref-type="bibr" rid="B14-jmse-11-00578">14</xref>,<xref ref-type="bibr" rid="B16-jmse-11-00578">16</xref>] are not present in the ports similar to the Split port, as they are mainly passenger ports. It has to be pointed out that some categories could be used, but for example the category &#x201C;fishing boat&#x201D; from [<xref ref-type="bibr" rid="B14-jmse-11-00578">14</xref>] is visually very different from fishing boats in the Mediterranean.</p>
+      <p>To conclude, we established that the configuration of maritime traffic should also be taken into account. This is because Mediterranean ports have a specific traffic configuration that is highly dependent on the port structure, meaning that traffic can range from smaller boats of all types, such as sailboats and speedboats, to passenger ferries and large cruise ships. In addition, the vast majority of ships are not monitored by conventional traffic monitoring systems. By applying these unique features into the proposed SPSCD dataset, the presented dataset can complement other available datasets for applications in this specific maritime zone.</p>
+    </sec>
+    <sec id="sec5-jmse-11-00578" sec-type="conclusions">
+      <title>5. Conclusions</title>
+      <p>As a complement to other available datasets, the SPSCD dataset is presented for ship detection, classification, or algorithm performance estimation for passenger ports. It also provides versatile ship annotations and classifications for Mediterranean passenger ports. The diversity of the dataset results from the selection of images taken under different weather conditions (e.g., rainy, cloudy, sunny), different illumination effects from the sun and sea surface reflections (different times of the year and day), and different sea state conditions. Therefore, each ship class contains images taken under the above-mentioned conditions, resulting in a wide variety of images in the dataset. In addition, the vast majority of the images contain the port and starboard sides of the ships.</p>
+      <p>Some limitations of the proposed SPSCD dataset, such as an imbalance between ship classes and a concentration of ship annotations in certain locations, should be noted. These imbalances could be addressed by applying data augmentation techniques. Additionally, this dataset does not include military ships and ships typical of cargo ports, but can otherwise be used for any passenger port with a large number of small- to medium-sized ships that are not monitored by the AIS and/or VTS service. The presented methodology can be applied to any maritime zone with a similar maritime traffic profile.</p>
+      <p>Finally, in the future work the dataset will be used to train DCNN models for ship detection and tracking for detailed monitoring of maritime zones. The dataset can be extended to include even more images with manually annotated ships. This can address the class imbalance limitations noted above and diversify the locations of ship annotations in the images. Additional ship classes can also be included if necessary.</p>
+    </sec>
+  </body>
+  <back>
+    <notes>
+      <title>Author Contributions</title>
+      <p>Conceptualization, M.P. and I.V.; methodology, M.P. and Z.L.; validation, J.&#x160;., Z.L. and M.P.; investigation, M.P.; resources, M.P. and Z.L.; writing&#x2014;original draft preparation, M.P.; writing&#x2014;review and editing, I.V., J.&#x160;. and Z.L.; visualization, M.P. and I.V.; supervision, I.V. and J.&#x160;. All authors have read and agreed to the published version of the manuscript.</p>
+    </notes>
+    <notes>
+      <title>Informed Consent Statement</title>
+      <p>Not applicable.</p>
+    </notes>
+    <notes>
+      <title>Data Availability Statement</title>
+      <p>The Split Port Ship Classification Dataset (SPSCD) can be downloaded from: <uri>https://labs.pfst.hr/maritime-dataset/</uri> (accessed on 1 February 2023) and used for scientific purposes only.</p>
+    </notes>
+    <notes notes-type="COI-statement">
+      <title>Conflicts of Interest</title>
+      <p>The authors declare no conflict of interest.</p>
+    </notes>
+    <app-group>
+      <app id="app1-jmse-11-00578">
+        <title>Appendix A</title>
+        <p>This appendix is a supplement to <xref ref-type="table" rid="jmse-11-00578-t003">Table 3</xref>, which shows the example ships from each class included in the proposed dataset. The ship images are extracted from the dataset and enlarged for better viewing as shown in <xref ref-type="fig" rid="jmse-11-00578-f0A1">Figure A1</xref>: Examples of ships from the dataset.</p>
+        <fig id="jmse-11-00578-f0A1" position="float">
+          <label>Figure A1</label>
+          <caption>
+            <p>(<bold>a</bold>,<bold>b</bold>) are small craft boats; (<bold>c</bold>&#x2013;<bold>e</bold>) are small fishing boats; (<bold>f</bold>) are fishing trawlers; (<bold>g</bold>,<bold>h</bold>) are large passenger ships; (<bold>i</bold>,<bold>j</bold>) are sailing boats; (<bold>k</bold>&#x2013;<bold>m</bold>) are speed crafts; (<bold>n</bold>,<bold>o</bold>) are motorboats; (<bold>p</bold>,<bold>q</bold>) are pleasure yachts; (<bold>r</bold>) is a medium ferry; (<bold>s</bold>) is a large ferry; (<bold>t</bold>) is a high-speed craft; and finally, (<bold>u</bold>,<bold>v</bold>) are small passenger ships.</p>
+          </caption>
+          <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g0A1.tif"/>
+        </fig>
+      </app>
+    </app-group>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1-jmse-11-00578">
+        <label>1.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ramin</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Mustaffa</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Ahmad</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Prediction of Marine Traffic Density Using Different Time Series Model from AIS Data of Port Klang and Straits of Malacca</article-title>
+          <source>Trans. Marit. Sci.</source>
+          <year>2020</year>
+          <volume>9</volume>
+          <fpage>217</fpage>
+          <lpage>223</lpage>
+          <pub-id pub-id-type="doi">10.7225/toms.v09.n02.006</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B2-jmse-11-00578">
+        <label>2.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Vuk&#x161;a</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Vidan</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Buklja&#x161;</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Pavi&#x107;</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Research on Ship Collision Probability Model Based on Monte Carlo Simulation and Bi-LSTM</article-title>
+          <source>J. Mar. Sci. Eng.</source>
+          <year>2022</year>
+          <volume>10</volume>
+          <elocation-id>1124</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/jmse10081124</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B3-jmse-11-00578">
+        <label>3.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ray</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Dr&#xE9;o</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Camossi</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Jousselme</surname>
+              <given-names>A.L.</given-names>
+            </name>
+            <name>
+              <surname>Iphar</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Heterogeneous Integrated Dataset for Maritime Intelligence, Surveillance, and Reconnaissance</article-title>
+          <source>Data Brief</source>
+          <year>2019</year>
+          <volume>25</volume>
+          <fpage>104141</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.dib.2019.104141</pub-id>
+          <pub-id pub-id-type="pmid">31321262</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B4-jmse-11-00578">
+        <label>4.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Sko&#x10D;ibu&#x161;i&#x107;</surname>
+              <given-names>M.B.</given-names>
+            </name>
+            <name>
+              <surname>Gali&#x107;</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Vidan</surname>
+              <given-names>P.</given-names>
+            </name>
+          </person-group>
+          <article-title>Overview of the Vessel Traffic System in the Republic of Croatia</article-title>
+          <source>Management Perspective for Transport Telematics, Proceedings of the 18th International Conference on Transport System Telematics, TST 2018, Krakow, Poland, 20&#x2013;23 March 2018</source>
+          <person-group person-group-type="editor">
+            <name>
+              <surname>Mikulski</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <publisher-name>Springer</publisher-name>
+          <publisher-loc>Cham, Switzerland</publisher-loc>
+          <year>2018</year>
+          <volume>Volume 897</volume>
+          <fpage>380</fpage>
+          <lpage>394</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B5-jmse-11-00578">
+        <label>5.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Bloisi</surname>
+              <given-names>D.D.</given-names>
+            </name>
+            <name>
+              <surname>Iocchi</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Pennisi</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Tombolini</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>ARGOS-Venice Boat Classification</article-title>
+          <source>Proceedings of the AVSS 2015&#x2014;12th IEEE International Conference on Advanced Video and Signal Based Surveillance</source>
+          <conf-loc>Karlsruhe, Germany</conf-loc>
+          <conf-date>25&#x2013;28 August 2015</conf-date>
+          <pub-id pub-id-type="doi">10.1109/AVSS.2015.7301727</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B6-jmse-11-00578">
+        <label>6.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Mahadevan</surname>
+              <given-names>V.</given-names>
+            </name>
+            <name>
+              <surname>Vasconcelos</surname>
+              <given-names>N.</given-names>
+            </name>
+          </person-group>
+          <article-title>Spatiotemporal Saliency in Dynamic Scenes</article-title>
+          <source>IEEE Trans. Pattern Anal. Mach. Intell.</source>
+          <year>2010</year>
+          <volume>32</volume>
+          <fpage>171</fpage>
+          <lpage>177</lpage>
+          <pub-id pub-id-type="doi">10.1109/TPAMI.2009.112</pub-id>
+          <pub-id pub-id-type="pmid">19926907</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B7-jmse-11-00578">
+        <label>7.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Vujovi&#x107;</surname>
+              <given-names>I.</given-names>
+            </name>
+            <name>
+              <surname>Petkovi&#x107;</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Kuzmani&#x107;</surname>
+              <given-names>I.</given-names>
+            </name>
+            <name>
+              <surname>&#x160;oda</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Visualization Approach to Presentation of New Referral Dataset for Maritime Zone Video Surveillance in Various Weather Conditions</article-title>
+          <source>Engineering Design Applications IV: Structures, Materials and Processes</source>
+          <person-group person-group-type="editor">
+            <name>
+              <surname>&#xD6;chsner</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Altenbach</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <publisher-name>Springer</publisher-name>
+          <publisher-loc>Cham, Switzerland</publisher-loc>
+          <year>2021</year>
+        </element-citation>
+      </ref>
+      <ref id="B8-jmse-11-00578">
+        <label>8.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Cullen</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Konrad</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Little</surname>
+              <given-names>T.D.C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Detection and Summarization of Salient Events in Coastal Environments</article-title>
+          <source>Proceedings of the 2012 IEEE Ninth International Conference on Advanced Video and Signal-Based Surveillance</source>
+          <conf-loc>Beijing, China</conf-loc>
+          <conf-date>18&#x2013;21 September 2012</conf-date>
+          <fpage>7</fpage>
+          <lpage>12</lpage>
+          <pub-id pub-id-type="doi">10.1109/AVSS.2012.35</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9-jmse-11-00578">
+        <label>9.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hashmani</surname>
+              <given-names>M.A.</given-names>
+            </name>
+            <name>
+              <surname>Umair</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Novel Visual-Range Sea Image Dataset for Sea Horizon Line Detection in Changing Maritime Scenes</article-title>
+          <source>J. Mar. Sci. Eng.</source>
+          <year>2022</year>
+          <volume>10</volume>
+          <elocation-id>193</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/jmse10020193</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B10-jmse-11-00578">
+        <label>10.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Jodoin</surname>
+              <given-names>P.M.</given-names>
+            </name>
+            <name>
+              <surname>Porikli</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Konrad</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Benezeth</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Ishwar</surname>
+              <given-names>P.</given-names>
+            </name>
+          </person-group>
+          <article-title>CDnet 2014: An Expanded Change Detection Benchmark Dataset</article-title>
+          <source>Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition Workshops</source>
+          <conf-loc>Columbus, OH, USA</conf-loc>
+          <conf-date>23&#x2013;28 June 2014</conf-date>
+          <fpage>393</fpage>
+          <lpage>400</lpage>
+          <pub-id pub-id-type="doi">10.1109/CVPRW.2014.126</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B11-jmse-11-00578">
+        <label>11.</label>
+        <element-citation publication-type="web">
+          <article-title>Classification of Ship Images</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.kaggle.com/code/teeyee314/classification-of-ship-images/notebook" ext-link-type="uri">https://www.kaggle.com/code/teeyee314/classification-of-ship-images/notebook</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2023-01-23">(accessed on 23 January 2023)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B12-jmse-11-00578">
+        <label>12.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lin</surname>
+              <given-names>T.Y.</given-names>
+            </name>
+            <name>
+              <surname>Maire</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Belongie</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Hays</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Perona</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Ramanan</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Doll&#xE1;r</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Zitnick</surname>
+              <given-names>C.L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Microsoft COCO: Common Objects in Context</article-title>
+          <source>Computer Vision&#x2014;ECCV 2014, Proceedings of the ECCV: European Conference on Computer Vision, Zurich, Switzerland, 6&#x2013;12 September, 2014</source>
+          <person-group person-group-type="editor">
+            <name>
+              <surname>Fleet</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Pajdla</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Schiele</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Tuytelaars</surname>
+              <given-names>T.</given-names>
+            </name>
+          </person-group>
+          <publisher-name>Springer</publisher-name>
+          <publisher-loc>Cham, Switzerland</publisher-loc>
+          <year>2014</year>
+          <fpage>740</fpage>
+          <lpage>755</lpage>
+          <pub-id pub-id-type="doi">10.48550/arxiv.1405.0312</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B13-jmse-11-00578">
+        <label>13.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Prasad</surname>
+              <given-names>D.K.</given-names>
+            </name>
+            <name>
+              <surname>Rajan</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Rachmawati</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Rajabally</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Quek</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Video Processing from Electro-Optical Sensors for Object Detection and Tracking in a Maritime Environment: A Survey</article-title>
+          <source>IEEE Trans. Intell. Transp. Syst.</source>
+          <year>2017</year>
+          <volume>18</volume>
+          <fpage>1993</fpage>
+          <lpage>2016</lpage>
+          <pub-id pub-id-type="doi">10.1109/TITS.2016.2634580</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B14-jmse-11-00578">
+        <label>14.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Shao</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Wu</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Du</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>SeaShips: A Large-Scale Precisely Annotated Dataset for Ship Detection</article-title>
+          <source>IEEE Trans. Multimed.</source>
+          <year>2018</year>
+          <volume>20</volume>
+          <fpage>2593</fpage>
+          <lpage>2604</lpage>
+          <pub-id pub-id-type="doi">10.1109/TMM.2018.2865686</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B15-jmse-11-00578">
+        <label>15.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Patino</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Cane</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Ferryman</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Comprehensive Maritime Benchmark Dataset for Detection, Tracking and Threat Recognition</article-title>
+          <source>Proceedings of the AVSS 2021&#x2014;17th IEEE International Conference on Advanced Video and Signal-Based Surveillance</source>
+          <conf-loc>Washington, DC, USA</conf-loc>
+          <conf-date>16&#x2013;19 November 2021</conf-date>
+        </element-citation>
+      </ref>
+      <ref id="B16-jmse-11-00578">
+        <label>16.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Kaur</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Aziz</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Jain</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Patel</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Hirokawa</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Townsend</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Reimers</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Hua</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Sea Situational Awareness (SeaSAw) Dataset</article-title>
+          <source>Proceedings of the 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)</source>
+          <conf-loc>New Orleans, LA, USA</conf-loc>
+          <conf-date>21&#x2013;24 June 2022</conf-date>
+          <fpage>2578</fpage>
+          <lpage>2586</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B17-jmse-11-00578">
+        <label>17.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ribeiro</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Damas</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Bernardino</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Real-Time Ship Segmentation in Maritime Surveillance Videos Using Automatically Annotated Synthetic Datasets</article-title>
+          <source>Sensors</source>
+          <year>2022</year>
+          <volume>22</volume>
+          <elocation-id>8090</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/s22218090</pub-id>
+          <pub-id pub-id-type="pmid">36365787</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B18-jmse-11-00578">
+        <label>18.</label>
+        <element-citation publication-type="web">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Atalar</surname>
+              <given-names>O.</given-names>
+            </name>
+            <name>
+              <surname>Bartan</surname>
+              <given-names>B.</given-names>
+            </name>
+          </person-group>
+          <article-title>Ship Classification Using an Image Dataset, s2cid: 211099356</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://cs229.stanford.edu/proj2017/final-reports/5244159.pdf" ext-link-type="uri">http://cs229.stanford.edu/proj2017/final-reports/5244159.pdf</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2023-01-25">(accessed on 25 January 2023)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B19-jmse-11-00578">
+        <label>19.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wang</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Liang</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Xu</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Zong</surname>
+              <given-names>R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Recognition and Classification of Ship Images Based on SMS-PCNN Model</article-title>
+          <source>Front Neurorobot.</source>
+          <year>2022</year>
+          <volume>16</volume>
+          <fpage>889308</fpage>
+          <pub-id pub-id-type="doi">10.3389/fnbot.2022.889308</pub-id>
+          <pub-id pub-id-type="pmid">35770274</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B20-jmse-11-00578">
+        <label>20.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhang</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Ji</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Pan</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>Survey on Deep Learning-Based Marine Object Detection</article-title>
+          <source>J. Adv. Transp.</source>
+          <year>2021</year>
+          <volume>2021</volume>
+          <fpage>5808206</fpage>
+          <pub-id pub-id-type="doi">10.1155/2021/5808206</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B21-jmse-11-00578">
+        <label>21.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Park</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Ham</surname>
+              <given-names>S.H.</given-names>
+            </name>
+            <name>
+              <surname>Kim</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>An</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Object Recognition and Tracking in Moving Videos for Maritime Autonomous Surface Ships</article-title>
+          <source>J. Mar. Sci. Eng.</source>
+          <year>2022</year>
+          <volume>10</volume>
+          <elocation-id>841</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/jmse10070841</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B22-jmse-11-00578">
+        <label>22.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Heller</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Rizk</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Douguet</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Baghdadi</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Diguet</surname>
+              <given-names>J.-P.</given-names>
+            </name>
+          </person-group>
+          <article-title>Marine Objects Detection Using Deep Learning on Embedded Edge Devices</article-title>
+          <source>Proceedings of the IEEE International Workshop on Rapid System Prototyping (RSP), part of Embedded Systems Week (ESWEEK)</source>
+          <conf-loc>Shanghai (virtual), China</conf-loc>
+          <conf-date>13&#x2013;14 October 2022</conf-date>
+        </element-citation>
+      </ref>
+      <ref id="B23-jmse-11-00578">
+        <label>23.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Redmon</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Divvala</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Girshick</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Farhadi</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>You Only Look Once: Unified, Real-Time Object Detection</article-title>
+          <source>Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)</source>
+          <conf-loc>Las Vegas, NV, USA</conf-loc>
+          <conf-date>27&#x2013;30 June 2016</conf-date>
+        </element-citation>
+      </ref>
+      <ref id="B24-jmse-11-00578">
+        <label>24.</label>
+        <element-citation publication-type="web">
+          <article-title>Statistics&#x2014;Lu&#x10D;ka Uprava Split</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://portsplit.hr/en/port-of-split/statistics/" ext-link-type="uri">https://portsplit.hr/en/port-of-split/statistics/</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2023-02-07">(accessed on 7 February 2023)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B25-jmse-11-00578">
+        <label>25.</label>
+        <element-citation publication-type="web">
+          <article-title>Dahua TPC-PT8620A-TB</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.dahuasecurity.com/products/productDetail/26237" ext-link-type="uri">https://www.dahuasecurity.com/products/productDetail/26237</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2023-02-11">(accessed on 11 February 2023)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B26-jmse-11-00578">
+        <label>26.</label>
+        <element-citation publication-type="web">
+          <article-title>GitHub&#x2014;AlexeyAB/Yolo_mark: GUI for Marking Bounded Boxes of Objects in Images for Training Neural Network Yolo v3 and v2</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/AlexeyAB/Yolo_mark" ext-link-type="uri">https://github.com/AlexeyAB/Yolo_mark</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2023-01-23">(accessed on 23 January 2023)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B27-jmse-11-00578">
+        <label>27.</label>
+        <element-citation publication-type="web">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Redmon</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Darknet: Open Source Neural Networks in C</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pjreddie.com/darknet/" ext-link-type="uri">https://pjreddie.com/darknet/</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2023-01-23">(accessed on 23 January 2023)</date-in-citation>
+        </element-citation>
+      </ref>
+    </ref-list>
+    <sec sec-type="display-objects">
+      <title>Figures and Tables</title>
+      <fig id="jmse-11-00578-f001" position="float">
+        <label>Figure 1</label>
+        <caption>
+          <p>Dataset creation flowchart.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g001.tif"/>
+      </fig>
+      <fig id="jmse-11-00578-f002" position="float">
+        <label>Figure 2</label>
+        <caption>
+          <p>Number of passengers and vehicles transported in the port of Split from 2009 to 2019.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g002.tif"/>
+      </fig>
+      <fig id="jmse-11-00578-f003" position="float">
+        <label>Figure 3</label>
+        <caption>
+          <p>Adapted from [<xref ref-type="bibr" rid="B24-jmse-11-00578">24</xref>]; generalized configuration of the Port of Split.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g003.tif"/>
+      </fig>
+      <fig id="jmse-11-00578-f004" position="float">
+        <label>Figure 4</label>
+        <caption>
+          <p>Annotated image from the proposed dataset.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g004.tif"/>
+      </fig>
+      <fig id="jmse-11-00578-f005" position="float">
+        <label>Figure 5</label>
+        <caption>
+          <p>Distribution histogram of class annotations.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g005.tif"/>
+      </fig>
+      <fig id="jmse-11-00578-f006" position="float">
+        <label>Figure 6</label>
+        <caption>
+          <p>Histogram of the distribution of the number of ships per image.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g006.tif"/>
+      </fig>
+      <fig id="jmse-11-00578-f007" position="float">
+        <label>Figure 7</label>
+        <caption>
+          <p>(<bold>a</bold>) Distribution of position of all annotations; (<bold>b</bold>) Heatmap of the annotation size.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g007.tif"/>
+      </fig>
+      <fig id="jmse-11-00578-f008" position="float">
+        <label>Figure 8</label>
+        <caption>
+          <p>2D correlogram of annotation positions versus sizes.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jmse-11-00578-g008.tif"/>
+      </fig>
+      <table-wrap id="jmse-11-00578-t001" position="float">
+        <object-id pub-id-type="pii">jmse-11-00578-t001_Table 1</object-id>
+        <label>Table 1</label>
+        <caption>
+          <p>Number of images, ship categories, and instances within the datasets.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Dataset Name</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Number of Images</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Number of Ship<break/>Categories</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Number of Ship<break/>Instances</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">MarDCT [<xref ref-type="bibr" rid="B5-jmse-11-00578">5</xref>]</td>
+              <td align="center" valign="middle">6743</td>
+              <td align="center" valign="middle">5 general and 24 subcategories</td>
+              <td align="center" valign="middle">N/A</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Dataset [<xref ref-type="bibr" rid="B11-jmse-11-00578">11</xref>]</td>
+              <td align="center" valign="middle">8932</td>
+              <td align="center" valign="middle">5</td>
+              <td align="center" valign="middle">6252</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">COCO <sup>1</sup> [<xref ref-type="bibr" rid="B12-jmse-11-00578">12</xref>]</td>
+              <td align="center" valign="middle">3146</td>
+              <td align="center" valign="middle">1</td>
+              <td align="center" valign="middle">25,000</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">SMD [<xref ref-type="bibr" rid="B13-jmse-11-00578">13</xref>]</td>
+              <td align="center" valign="middle">20,367</td>
+              <td align="center" valign="middle">10</td>
+              <td align="center" valign="middle">157,668</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">SeaShips [<xref ref-type="bibr" rid="B14-jmse-11-00578">14</xref>]</td>
+              <td align="center" valign="middle">31,455</td>
+              <td align="center" valign="middle">6</td>
+              <td align="center" valign="middle">40,077</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">IPATCH [<xref ref-type="bibr" rid="B15-jmse-11-00578">15</xref>]</td>
+              <td align="center" valign="middle">12,928</td>
+              <td align="center" valign="middle">N/A</td>
+              <td align="center" valign="middle">N/A</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">SeaSAw [<xref ref-type="bibr" rid="B16-jmse-11-00578">16</xref>]</td>
+              <td align="center" valign="middle">1.9 M</td>
+              <td align="center" valign="middle">12</td>
+              <td align="center" valign="middle">14.6 M</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">MarSyn [<xref ref-type="bibr" rid="B17-jmse-11-00578">17</xref>]</td>
+              <td align="center" valign="middle">25,000</td>
+              <td align="center" valign="middle">6</td>
+              <td align="center" valign="middle">35,000</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Dataset [<xref ref-type="bibr" rid="B18-jmse-11-00578">18</xref>]</td>
+              <td align="center" valign="middle">1200</td>
+              <td align="center" valign="middle">5</td>
+              <td align="center" valign="middle">N/A</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Dataset [<xref ref-type="bibr" rid="B19-jmse-11-00578">19</xref>]</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">5062</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">12</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">N/A</td>
+            </tr>
+          </tbody>
+        </table>
+        <table-wrap-foot>
+          <fn>
+            <p><sup>1</sup> Only images with ships.</p>
+          </fn>
+        </table-wrap-foot>
+      </table-wrap>
+      <table-wrap id="jmse-11-00578-t002" position="float">
+        <object-id pub-id-type="pii">jmse-11-00578-t002_Table 2</object-id>
+        <label>Table 2</label>
+        <caption>
+          <p>Dahua DH-TPC-PT8620A-T technical specification.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Visible Camera</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin"> </th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Visible Lens</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin"> </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">Image sensor</td>
+              <td align="center" valign="middle">1/1.9&#x2033; Sony CMOS</td>
+              <td align="center" valign="middle">Focal Length</td>
+              <td align="center" valign="middle">6~180 mm</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Effective Pixels</td>
+              <td align="center" valign="middle">1944(H) &#xD7; 1092(V)</td>
+              <td align="center" valign="middle">Max Aperture</td>
+              <td align="center" valign="middle">F1.5~F4.3</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Electronic Shutter Speed</td>
+              <td align="center" valign="middle">1/1~1/30,000 s</td>
+              <td align="center" valign="middle">Ange of View</td>
+              <td align="center" valign="middle">H 59&#xB0;~2.4&#xB0;</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Min. Illumination</td>
+              <td align="center" valign="middle">0.001 Lux@F1.5(Color), 0.0001 Lux@F1.5(B/W)</td>
+              <td align="center" valign="middle">Optical Zoom</td>
+              <td align="center" valign="middle">30x</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">S/N Ratio</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">More than 55 dB</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Focus Control</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Auto/Manual</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="jmse-11-00578-t003" position="float">
+        <object-id pub-id-type="pii">jmse-11-00578-t003_Table 3</object-id>
+        <label>Table 3</label>
+        <caption>
+          <p>This table contains 12 specific categories of ship classifications with descriptions (see the <xref ref-type="app" rid="app1-jmse-11-00578">Appendix A</xref>).</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Cat. ID <sup>1</sup></th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Category Name</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">0</td>
+              <td align="center" valign="middle">Small Craft</td>
+              <td align="center" valign="middle">Small training sailboat with a length &#x2264; 6 m, dinghy, canoe, jet skis, windsurf boards, stand-up pedal board</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">1</td>
+              <td align="center" valign="middle">Small Fishing Boat</td>
+              <td align="center" valign="middle">Private boats and fishing boats with a length &#x2264; 7 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">2</td>
+              <td align="center" valign="middle">Small Passenger Ship</td>
+              <td align="center" valign="middle">Passenger ships and excursion ships up to 500 GT and length &#x2264; 50 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">3</td>
+              <td align="center" valign="middle">Fishing Trawler</td>
+              <td align="center" valign="middle">Fishing boats with length a &gt;7 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">4</td>
+              <td align="center" valign="middle">Large Passenger Ship</td>
+              <td align="center" valign="middle">Large ship, used exclusively for passenger transport, with a length &#x2265; 130 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">5</td>
+              <td align="center" valign="middle">Sailing Boat</td>
+              <td align="center" valign="middle">Mono-hull and multi-hull sailing boats with a length &gt; 6 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">6</td>
+              <td align="center" valign="middle">Speed Craft</td>
+              <td align="center" valign="middle">Speedboats of all types (made of rubber, plastic, aluminum, etc.) and a length &gt; 3 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">7</td>
+              <td align="center" valign="middle">Motorboat</td>
+              <td align="center" valign="middle">Motorboats, also called powerboats, with a length of 7 m to 12 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">8</td>
+              <td align="center" valign="middle">Pleasure Yacht</td>
+              <td align="center" valign="middle">Private or chartered pleasure yachts (or motorboats) with a length &gt; 12 m</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">9</td>
+              <td align="center" valign="middle">Medium Ferry</td>
+              <td align="center" valign="middle">Passenger ferry or RO-RO ferry with a length &#x2264; 90 m, &#x2264;1000 passengers and/or &#x2264;150 vehicles</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">10</td>
+              <td align="center" valign="middle">Large Ferry</td>
+              <td align="center" valign="middle">Passenger ferry or RO-RO ferry with a length &gt; 90 m, &gt;1000 passengers and/or &gt;150 vehicles</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">11</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">High speed craft</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">High-speed passenger catamarans with a length of up to 50 m</td>
+            </tr>
+          </tbody>
+        </table>
+        <table-wrap-foot>
+          <fn>
+            <p><sup>1</sup> Category ID is sorted in the order of its appearance in the dataset.</p>
+          </fn>
+        </table-wrap-foot>
+      </table-wrap>
+      <table-wrap id="jmse-11-00578-t004" position="float">
+        <object-id pub-id-type="pii">jmse-11-00578-t004_Table 4</object-id>
+        <label>Table 4</label>
+        <caption>
+          <p>Example of a .txt file with single annotation.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Object ID</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">X BB Center</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">Y BB Center</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">BB Width</th>
+              <th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin">BB Height</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">10</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.525922</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.279907</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.428083</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.208148</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+    </sec>
+    <fn-group>
+      <fn>
+        <p><bold>Disclaimer/Publisher&#x2019;s Note:</bold> The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.</p>
+      </fn>
+    </fn-group>
+  </back>
+</article>

@@ -1,0 +1,10 @@
+# locais da máquina
+.claude/
+Near-Obsidian/.obsidian/workspace.json
+.venv/
+__pycache__/
+# arquivos pesados: ficam nas releases do GitHub
+*.pt
+*.onnx
+*.mp4
+*.epub

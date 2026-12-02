@@ -1,0 +1,14 @@
+names:
+  0: Navio/Embarcação
+  1: Lancha
+  2: Balsa/Ferry
+  3: Barco
+  4: Veleiro
+  5: Caiaque
+  6: Boia
+  7: Pássaro/Avião
+  8: Barco de Pesca
+nc: 9
+path: /kaggle/working
+train: train.txt
+val: val.txt
